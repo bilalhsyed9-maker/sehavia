@@ -1,0 +1,1606 @@
+{
+  "schema_version": 1,
+  "project": {
+    "id": "blank-4czop1",
+    "name": "Sehavia",
+    "directory": "sehavia"
+  },
+  "build": {
+    "mode": "export",
+    "format": true
+  },
+  "exported_at": "2026-08-15T23:49:18.443631Z",
+  "files": [
+    ".flutterflow/export_manifest.json",
+    ".gitignore",
+    ".metadata",
+    "README.md",
+    "analysis_options.yaml",
+    "android/.gitignore",
+    "android/app/build.gradle",
+    "android/app/proguard-rules.pro",
+    "android/app/src/debug/AndroidManifest.xml",
+    "android/app/src/main/AndroidManifest.xml",
+    "android/app/src/main/kotlin/com/example/my_project/MainActivity.kt",
+    "android/app/src/main/res/drawable/launch_background.xml",
+    "android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+    "android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+    "android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+    "android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+    "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "android/app/src/main/res/values-night-v31/styles.xml",
+    "android/app/src/main/res/values-night/styles.xml",
+    "android/app/src/main/res/values-v31/styles.xml",
+    "android/app/src/main/res/values/strings.xml",
+    "android/app/src/main/res/values/styles.xml",
+    "android/app/src/profile/AndroidManifest.xml",
+    "android/build.gradle",
+    "android/gradle.properties",
+    "android/gradle/wrapper/gradle-wrapper.properties",
+    "android/settings.gradle",
+    "assets/audios/favicon.png",
+    "assets/environment_values/environment.json",
+    "assets/fonts/favicon.png",
+    "assets/images/favicon.png",
+    "assets/jsons/favicon.png",
+    "assets/pdfs/favicon.png",
+    "assets/rive_animations/favicon.png",
+    "assets/videos/favicon.png",
+    "ios/.gitignore",
+    "ios/Flutter/AppFrameworkInfo.plist",
+    "ios/Flutter/Debug.xcconfig",
+    "ios/Flutter/Release.xcconfig",
+    "ios/ImageNotification/Info.plist",
+    "ios/ImageNotification/NotificationService.swift",
+    "ios/Podfile",
+    "ios/Runner.xcodeproj/project.pbxproj",
+    "ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+    "ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist",
+    "ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings",
+    "ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme",
+    "ios/Runner.xcworkspace/contents.xcworkspacedata",
+    "ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist",
+    "ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings",
+    "ios/Runner/AppDelegate.swift",
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json",
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png",
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png",
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png",
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png",
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png",
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png",
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png",
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png",
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png",
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png",
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png",
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png",
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png",
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png",
+    "ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json",
+    "ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png",
+    "ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png",
+    "ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png",
+    "ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md",
+    "ios/Runner/Base.lproj/LaunchScreen.storyboard",
+    "ios/Runner/Base.lproj/Main.storyboard",
+    "ios/Runner/Info.plist",
+    "ios/Runner/PrivacyInfo.xcprivacy",
+    "ios/Runner/Runner-Bridging-Header.h",
+    "ios/Runner/Runner.entitlements",
+    "lib/add_medication/add_medication_model.dart",
+    "lib/add_medication/add_medication_widget.dart",
+    "lib/auth/auth_manager.dart",
+    "lib/auth/base_auth_user_provider.dart",
+    "lib/auth/supabase_auth/auth_util.dart",
+    "lib/auth/supabase_auth/email_auth.dart",
+    "lib/auth/supabase_auth/supabase_auth_manager.dart",
+    "lib/auth/supabase_auth/supabase_user_provider.dart",
+    "lib/backend/api_requests/api_calls.dart",
+    "lib/backend/api_requests/api_manager.dart",
+    "lib/backend/api_requests/browser_client_stub.dart",
+    "lib/backend/api_requests/get_streamed_response.dart",
+    "lib/backend/schema/structs/allergy_entry_struct.dart",
+    "lib/backend/schema/structs/bp_reading_struct.dart",
+    "lib/backend/schema/structs/condition_entry_struct.dart",
+    "lib/backend/schema/structs/consent_entry_struct.dart",
+    "lib/backend/schema/structs/diet_plan_entry_struct.dart",
+    "lib/backend/schema/structs/doctor_entry_struct.dart",
+    "lib/backend/schema/structs/drug_suggestion_entry_struct.dart",
+    "lib/backend/schema/structs/exercise_routine_entry_struct.dart",
+    "lib/backend/schema/structs/family_history_entry_struct.dart",
+    "lib/backend/schema/structs/index.dart",
+    "lib/backend/schema/structs/job_nature_entry_struct.dart",
+    "lib/backend/schema/structs/latest_upload_result_struct.dart",
+    "lib/backend/schema/structs/link_request_result_struct.dart",
+    "lib/backend/schema/structs/linked_doctor_entry_struct.dart",
+    "lib/backend/schema/structs/linked_patient_entry_struct.dart",
+    "lib/backend/schema/structs/medication_entry_struct.dart",
+    "lib/backend/schema/structs/medication_log_entry_struct.dart",
+    "lib/backend/schema/structs/medication_schedule_entry_struct.dart",
+    "lib/backend/schema/structs/menstrual_cycle_entry_struct.dart",
+    "lib/backend/schema/structs/patient_summary_struct.dart",
+    "lib/backend/schema/structs/report_entry_struct.dart",
+    "lib/backend/schema/structs/signed_url_result_struct.dart",
+    "lib/backend/schema/structs/sleep_history_entry_struct.dart",
+    "lib/backend/schema/structs/social_history_entry_struct.dart",
+    "lib/backend/schema/structs/sugar_reading_struct.dart",
+    "lib/backend/schema/structs/surgical_history_entry_struct.dart",
+    "lib/backend/schema/structs/upsert_profile_result_struct.dart",
+    "lib/backend/schema/util/schema_util.dart",
+    "lib/backend/supabase/database/database.dart",
+    "lib/backend/supabase/database/row.dart",
+    "lib/backend/supabase/database/table.dart",
+    "lib/backend/supabase/database/tables/allergies.dart",
+    "lib/backend/supabase/database/tables/conditions_list.dart",
+    "lib/backend/supabase/database/tables/consents.dart",
+    "lib/backend/supabase/database/tables/diet_plans.dart",
+    "lib/backend/supabase/database/tables/doctor_patient_link.dart",
+    "lib/backend/supabase/database/tables/doctors.dart",
+    "lib/backend/supabase/database/tables/drug_reference.dart",
+    "lib/backend/supabase/database/tables/exercise_routine.dart",
+    "lib/backend/supabase/database/tables/family_history.dart",
+    "lib/backend/supabase/database/tables/job_nature.dart",
+    "lib/backend/supabase/database/tables/medical_conditions.dart",
+    "lib/backend/supabase/database/tables/medication_logs.dart",
+    "lib/backend/supabase/database/tables/medication_schedule.dart",
+    "lib/backend/supabase/database/tables/medications.dart",
+    "lib/backend/supabase/database/tables/menstrual_cycles.dart",
+    "lib/backend/supabase/database/tables/patients.dart",
+    "lib/backend/supabase/database/tables/reports.dart",
+    "lib/backend/supabase/database/tables/sleep_history.dart",
+    "lib/backend/supabase/database/tables/social_history.dart",
+    "lib/backend/supabase/database/tables/surgical_history.dart",
+    "lib/backend/supabase/database/tables/vitals_bp.dart",
+    "lib/backend/supabase/database/tables/vitals_sugar.dart",
+    "lib/backend/supabase/storage/storage.dart",
+    "lib/backend/supabase/supabase.dart",
+    "lib/components/form_section_child2_model.dart",
+    "lib/components/form_section_child2_widget.dart",
+    "lib/components/form_section_child3_model.dart",
+    "lib/components/form_section_child3_widget.dart",
+    "lib/components/form_section_child_model.dart",
+    "lib/components/form_section_child_widget.dart",
+    "lib/components/form_section_model.dart",
+    "lib/components/form_section_widget.dart",
+    "lib/consents/consents_model.dart",
+    "lib/consents/consents_widget.dart",
+    "lib/custom_code/actions/index.dart",
+    "lib/custom_code/actions/init_one_signal.dart",
+    "lib/custom_code/actions/register_one_signal_user.dart",
+    "lib/custom_code/actions/sign_in_as_doctor.dart",
+    "lib/custom_code/actions/sign_up_as_doctor.dart",
+    "lib/custom_code/functions/calculate_bmi.dart",
+    "lib/custom_code/functions/calculate_bp_alert_tier.dart",
+    "lib/custom_code/functions/calculate_sugar_alert_tier.dart",
+    "lib/custom_code/functions/format_bmi.dart",
+    "lib/dashboard/dashboard_model.dart",
+    "lib/dashboard/dashboard_widget.dart",
+    "lib/diet_plans/diet_plans_model.dart",
+    "lib/diet_plans/diet_plans_widget.dart",
+    "lib/doctor_dashboard/doctor_dashboard_model.dart",
+    "lib/doctor_dashboard/doctor_dashboard_widget.dart",
+    "lib/doctor_patient_detail/doctor_patient_detail_model.dart",
+    "lib/doctor_patient_detail/doctor_patient_detail_widget.dart",
+    "lib/doctor_profile_setup/doctor_profile_setup_model.dart",
+    "lib/doctor_profile_setup/doctor_profile_setup_widget.dart",
+    "lib/doctor_signup_login/doctor_signup_login_model.dart",
+    "lib/doctor_signup_login/doctor_signup_login_widget.dart",
+    "lib/edit_medication/edit_medication_model.dart",
+    "lib/edit_medication/edit_medication_widget.dart",
+    "lib/environment_values.dart",
+    "lib/flutter_flow/custom_functions.dart",
+    "lib/flutter_flow/flutter_flow_animations.dart",
+    "lib/flutter_flow/flutter_flow_button_tabbar.dart",
+    "lib/flutter_flow/flutter_flow_drop_down.dart",
+    "lib/flutter_flow/flutter_flow_icon_button.dart",
+    "lib/flutter_flow/flutter_flow_model.dart",
+    "lib/flutter_flow/flutter_flow_theme.dart",
+    "lib/flutter_flow/flutter_flow_util.dart",
+    "lib/flutter_flow/flutter_flow_widgets.dart",
+    "lib/flutter_flow/form_field_controller.dart",
+    "lib/flutter_flow/keep_alive_wrapper.dart",
+    "lib/flutter_flow/lat_lng.dart",
+    "lib/flutter_flow/nav/nav.dart",
+    "lib/flutter_flow/nav/serialization_util.dart",
+    "lib/flutter_flow/place.dart",
+    "lib/flutter_flow/upload_data.dart",
+    "lib/flutter_flow/uploaded_file.dart",
+    "lib/index.dart",
+    "lib/lifestyle_history/lifestyle_history_model.dart",
+    "lib/lifestyle_history/lifestyle_history_widget.dart",
+    "lib/main.dart",
+    "lib/medical_history/medical_history_model.dart",
+    "lib/medical_history/medical_history_widget.dart",
+    "lib/medical_reports/medical_reports_model.dart",
+    "lib/medical_reports/medical_reports_widget.dart",
+    "lib/medication_schedule/medication_schedule_model.dart",
+    "lib/medication_schedule/medication_schedule_widget.dart",
+    "lib/my_doctor/my_doctor_model.dart",
+    "lib/my_doctor/my_doctor_widget.dart",
+    "lib/profile_setup/profile_setup_model.dart",
+    "lib/profile_setup/profile_setup_widget.dart",
+    "lib/signup_login/signup_login_model.dart",
+    "lib/signup_login/signup_login_widget.dart",
+    "lib/vitals_tracking/vitals_tracking_model.dart",
+    "lib/vitals_tracking/vitals_tracking_widget.dart",
+    "pubspec.yaml",
+    "test/widget_test.dart",
+    "web/favicon.png",
+    "web/flutter_bootstrap.js",
+    "web/icons/Icon-192.png",
+    "web/icons/Icon-512.png",
+    "web/index.html"
+  ],
+  "entities": [
+    {
+      "type": "api_call",
+      "key": "21h0t3g1",
+      "name": "GetDietPlansEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "41z4w7xq",
+      "name": "UpsertPatientProfileEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "4n2rknag",
+      "name": "GetPatientSummaryEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "4ypvfapo",
+      "name": "GetMedicationsForDoctorEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "6cde8ji6",
+      "name": "AddMedicalConditionEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "6t5uj5ms",
+      "name": "GetMedicalConditionsEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "6uhgeobt",
+      "name": "GetMedicationScheduleEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "6wqs5t4x",
+      "name": "GetSleepHistoryEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "8epfjztk",
+      "name": "GetReportsEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "8jj4adl8",
+      "name": "GetSocialHistoryEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "8jscgrpc",
+      "name": "GetJobNatureEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "9wlk754g",
+      "name": "GetExerciseRoutineEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "ak4guktz",
+      "name": "GetSugarHistoryEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "b5zfnf0k",
+      "name": "GetAllergiesForDoctorEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "bi4hmhm3",
+      "name": "GenerateDietPlanEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "bw78ny1y",
+      "name": "RequestPatientLinkEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "cjgd9dd5",
+      "name": "GetLinkedDoctorsEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "cqnsi7c8",
+      "name": "GetReportsForDoctorEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "d4gx3srz",
+      "name": "AddMedicationScheduleEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "e15vcz7w",
+      "name": "AddMedicationEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "e9k36u98",
+      "name": "GetBpHistoryEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "eeo46dt2",
+      "name": "SearchDrugsEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "gs5h9i27",
+      "name": "GetMedicationLogsEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "gw6whxoc",
+      "name": "GetMedications",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseVitalsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "h3rhj9ih",
+      "name": "GetFamilyHistoryForDoctorEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "h6e4uii2",
+      "name": "GetReportUrlEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "hm7mg9rf",
+      "name": "GetFamilyHistoryEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "i6d4m4tc",
+      "name": "GetBpHistoryForDoctorEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "jy90opsz",
+      "name": "GetMedicalConditionsForDoctorEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "kxaslt05",
+      "name": "UpsertDoctorProfileEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "l5b7v3ce",
+      "name": "GetPatientSummary",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseVitalsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "lasmnmjn",
+      "name": "AddMenstrualCycleEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "ll41ob3e",
+      "name": "AddSmokingEntryEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "olpteezz",
+      "name": "GetBpHistory",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseVitalsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "rapyzlky",
+      "name": "FindLatestUploadEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "rd69s5ey",
+      "name": "AnalyzeReportEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "rx64ukfa",
+      "name": "GetPendingDoctorRequestsEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "smyp6s9k",
+      "name": "GetConsentsEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "u12iwp75",
+      "name": "GetLinkedPatientsForDoctorEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "v8q1m7bf",
+      "name": "AddSleepEntryEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "v8x4cqgc",
+      "name": "GetMenstrualCyclesEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "vch9gwue",
+      "name": "AddReportEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "wapvci10",
+      "name": "GetDoctorsEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "x7u0sn05",
+      "name": "GetSugarHistory",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseVitalsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "xhe2mmbh",
+      "name": "GetAllergiesEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "ycpc8xhc",
+      "name": "AcceptDoctorRequestEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "yth3y8rq",
+      "name": "GetSurgicalHistoryEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "z9uvv8bo",
+      "name": "GetSurgicalHistoryForDoctorEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "zgaivjks",
+      "name": "GetSugarHistoryForDoctorEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "api_call",
+      "key": "zpoe3bmm",
+      "name": "GetMedicationsEdge",
+      "primary_files": [
+        "lib/backend/api_requests/api_calls.dart"
+      ],
+      "group_name": "SupabaseEdgeFunctionsRest"
+    },
+    {
+      "type": "component",
+      "key": "Container_1jwz4rb6",
+      "name": "FormSectionChild3",
+      "primary_files": [
+        "lib/components/form_section_child3_model.dart",
+        "lib/components/form_section_child3_widget.dart"
+      ]
+    },
+    {
+      "type": "component",
+      "key": "Container_fkkhmym1",
+      "name": "FormSectionChild",
+      "primary_files": [
+        "lib/components/form_section_child_model.dart",
+        "lib/components/form_section_child_widget.dart"
+      ]
+    },
+    {
+      "type": "component",
+      "key": "Container_kn5vgmhr",
+      "name": "FormSection",
+      "primary_files": [
+        "lib/components/form_section_model.dart",
+        "lib/components/form_section_widget.dart"
+      ]
+    },
+    {
+      "type": "component",
+      "key": "Container_wa38j9eo",
+      "name": "FormSectionChild2",
+      "primary_files": [
+        "lib/components/form_section_child2_model.dart",
+        "lib/components/form_section_child2_widget.dart"
+      ]
+    },
+    {
+      "type": "custom_action",
+      "key": "16xbz0tv",
+      "name": "InitOneSignal",
+      "primary_files": [
+        "lib/custom_code/actions/init_one_signal.dart"
+      ],
+      "related_files": [
+        "lib/custom_code/actions/index.dart"
+      ]
+    },
+    {
+      "type": "custom_action",
+      "key": "2mmo1b23",
+      "name": "SignUpAsDoctor",
+      "primary_files": [
+        "lib/custom_code/actions/sign_up_as_doctor.dart"
+      ],
+      "related_files": [
+        "lib/custom_code/actions/index.dart"
+      ]
+    },
+    {
+      "type": "custom_action",
+      "key": "31dhfu7m",
+      "name": "SignInAsDoctor",
+      "primary_files": [
+        "lib/custom_code/actions/sign_in_as_doctor.dart"
+      ],
+      "related_files": [
+        "lib/custom_code/actions/index.dart"
+      ]
+    },
+    {
+      "type": "custom_action",
+      "key": "3r3amqnq",
+      "name": "RegisterOneSignalUser",
+      "primary_files": [
+        "lib/custom_code/actions/register_one_signal_user.dart"
+      ],
+      "related_files": [
+        "lib/custom_code/actions/index.dart"
+      ]
+    },
+    {
+      "type": "custom_function",
+      "key": "0a3f6gor",
+      "name": "calculateSugarAlertTier",
+      "primary_files": [
+        "lib/flutter_flow/custom_functions.dart"
+      ]
+    },
+    {
+      "type": "custom_function",
+      "key": "2axchhtu",
+      "name": "calculateBmi",
+      "primary_files": [
+        "lib/flutter_flow/custom_functions.dart"
+      ]
+    },
+    {
+      "type": "custom_function",
+      "key": "5quw5m3n",
+      "name": "formatBmi",
+      "primary_files": [
+        "lib/flutter_flow/custom_functions.dart"
+      ]
+    },
+    {
+      "type": "custom_function",
+      "key": "uppatr9g",
+      "name": "calculateBpAlertTier",
+      "primary_files": [
+        "lib/flutter_flow/custom_functions.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "23hqciuj",
+      "name": "ExerciseRoutineEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/exercise_routine_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "3nn1o1ik",
+      "name": "SignedUrlResult",
+      "primary_files": [
+        "lib/backend/schema/structs/signed_url_result_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "6df78e6u",
+      "name": "ReportEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/report_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "6nbk7jxu",
+      "name": "SugarReading",
+      "primary_files": [
+        "lib/backend/schema/structs/sugar_reading_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "7jadpg23",
+      "name": "LinkedPatientEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/linked_patient_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "8qcqnvz7",
+      "name": "LinkedDoctorEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/linked_doctor_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "97dku7lr",
+      "name": "SleepHistoryEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/sleep_history_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "97xafkwf",
+      "name": "MedicationScheduleEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/medication_schedule_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "ataz82jp",
+      "name": "MenstrualCycleEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/menstrual_cycle_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "bgezkum5",
+      "name": "ConditionEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/condition_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "d6msv80u",
+      "name": "PatientSummary",
+      "primary_files": [
+        "lib/backend/schema/structs/patient_summary_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "gkjscxqn",
+      "name": "DietPlanEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/diet_plan_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "iayfh97f",
+      "name": "LatestUploadResult",
+      "primary_files": [
+        "lib/backend/schema/structs/latest_upload_result_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "ilfujl8i",
+      "name": "LinkRequestResult",
+      "primary_files": [
+        "lib/backend/schema/structs/link_request_result_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "kjbdtjb4",
+      "name": "DrugSuggestionEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/drug_suggestion_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "mjjh338s",
+      "name": "MedicationLogEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/medication_log_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "mnvivq30",
+      "name": "SurgicalHistoryEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/surgical_history_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "q85tfv80",
+      "name": "FamilyHistoryEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/family_history_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "qmdo6mdt",
+      "name": "SocialHistoryEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/social_history_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "qqzzi23i",
+      "name": "MedicationEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/medication_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "t1sygxgj",
+      "name": "ConsentEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/consent_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "t9w1asft",
+      "name": "JobNatureEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/job_nature_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "tsjmogb5",
+      "name": "UpsertProfileResult",
+      "primary_files": [
+        "lib/backend/schema/structs/upsert_profile_result_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "tvmfovjy",
+      "name": "DoctorEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/doctor_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "wmtp5as0",
+      "name": "AllergyEntry",
+      "primary_files": [
+        "lib/backend/schema/structs/allergy_entry_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "data_struct",
+      "key": "zrham7yi",
+      "name": "BpReading",
+      "primary_files": [
+        "lib/backend/schema/structs/bp_reading_struct.dart"
+      ],
+      "related_files": [
+        "lib/backend/schema/structs/index.dart",
+        "lib/backend/schema/util/schema_util.dart"
+      ]
+    },
+    {
+      "type": "global",
+      "key": "index",
+      "name": "index.dart",
+      "primary_files": [
+        "lib/index.dart"
+      ]
+    },
+    {
+      "type": "global",
+      "key": "main",
+      "name": "main.dart",
+      "primary_files": [
+        "lib/main.dart"
+      ]
+    },
+    {
+      "type": "global",
+      "key": "routing",
+      "name": "routing",
+      "primary_files": [
+        "lib/flutter_flow/nav/nav.dart",
+        "lib/flutter_flow/nav/serialization_util.dart"
+      ]
+    },
+    {
+      "type": "global",
+      "key": "theme",
+      "name": "theme",
+      "primary_files": [
+        "lib/flutter_flow/flutter_flow_theme.dart"
+      ]
+    },
+    {
+      "type": "page",
+      "key": "Scaffold_430awluj",
+      "name": "DoctorPatientDetail",
+      "primary_files": [
+        "lib/doctor_patient_detail/doctor_patient_detail_model.dart",
+        "lib/doctor_patient_detail/doctor_patient_detail_widget.dart"
+      ]
+    },
+    {
+      "type": "page",
+      "key": "Scaffold_74sijgqb",
+      "name": "DoctorProfileSetup",
+      "primary_files": [
+        "lib/doctor_profile_setup/doctor_profile_setup_model.dart",
+        "lib/doctor_profile_setup/doctor_profile_setup_widget.dart"
+      ]
+    },
+    {
+      "type": "page",
+      "key": "Scaffold_a76mldqh",
+      "name": "MyDoctor",
+      "primary_files": [
+        "lib/my_doctor/my_doctor_model.dart",
+        "lib/my_doctor/my_doctor_widget.dart"
+      ]
+    },
+    {
+      "type": "page",
+      "key": "Scaffold_e4mjswdu",
+      "name": "MedicalReports",
+      "primary_files": [
+        "lib/medical_reports/medical_reports_model.dart",
+        "lib/medical_reports/medical_reports_widget.dart"
+      ]
+    },
+    {
+      "type": "page",
+      "key": "Scaffold_eb6p5f5w",
+      "name": "ProfileSetup",
+      "primary_files": [
+        "lib/profile_setup/profile_setup_model.dart",
+        "lib/profile_setup/profile_setup_widget.dart"
+      ]
+    },
+    {
+      "type": "page",
+      "key": "Scaffold_gvtj0xwl",
+      "name": "EditMedication",
+      "primary_files": [
+        "lib/edit_medication/edit_medication_model.dart",
+        "lib/edit_medication/edit_medication_widget.dart"
+      ]
+    },
+    {
+      "type": "page",
+      "key": "Scaffold_hftd14xm",
+      "name": "DoctorSignupLogin",
+      "primary_files": [
+        "lib/doctor_signup_login/doctor_signup_login_model.dart",
+        "lib/doctor_signup_login/doctor_signup_login_widget.dart"
+      ]
+    },
+    {
+      "type": "page",
+      "key": "Scaffold_jotf2ras",
+      "name": "MedicalHistory",
+      "primary_files": [
+        "lib/medical_history/medical_history_model.dart",
+        "lib/medical_history/medical_history_widget.dart"
+      ]
+    },
+    {
+      "type": "page",
+      "key": "Scaffold_kvvxlssh",
+      "name": "AddMedication",
+      "primary_files": [
+        "lib/add_medication/add_medication_model.dart",
+        "lib/add_medication/add_medication_widget.dart"
+      ]
+    },
+    {
+      "type": "page",
+      "key": "Scaffold_qhgnnr0n",
+      "name": "MedicationSchedule",
+      "primary_files": [
+        "lib/medication_schedule/medication_schedule_model.dart",
+        "lib/medication_schedule/medication_schedule_widget.dart"
+      ]
+    },
+    {
+      "type": "page",
+      "key": "Scaffold_qyqfjhhl",
+      "name": "Consents",
+      "primary_files": [
+        "lib/consents/consents_model.dart",
+        "lib/consents/consents_widget.dart"
+      ]
+    },
+    {
+      "type": "page",
+      "key": "Scaffold_w25njb0p",
+      "name": "DoctorDashboard",
+      "primary_files": [
+        "lib/doctor_dashboard/doctor_dashboard_model.dart",
+        "lib/doctor_dashboard/doctor_dashboard_widget.dart"
+      ]
+    },
+    {
+      "type": "page",
+      "key": "Scaffold_whhuj2pa",
+      "name": "DietPlans",
+      "primary_files": [
+        "lib/diet_plans/diet_plans_model.dart",
+        "lib/diet_plans/diet_plans_widget.dart"
+      ]
+    },
+    {
+      "type": "page",
+      "key": "Scaffold_xv4u9lwx",
+      "name": "LifestyleHistory",
+      "primary_files": [
+        "lib/lifestyle_history/lifestyle_history_model.dart",
+        "lib/lifestyle_history/lifestyle_history_widget.dart"
+      ]
+    },
+    {
+      "type": "page",
+      "key": "Scaffold_xyyvv8h8",
+      "name": "SignupLogin",
+      "primary_files": [
+        "lib/signup_login/signup_login_model.dart",
+        "lib/signup_login/signup_login_widget.dart"
+      ]
+    },
+    {
+      "type": "page",
+      "key": "Scaffold_zh6lx2u8",
+      "name": "Dashboard",
+      "primary_files": [
+        "lib/dashboard/dashboard_model.dart",
+        "lib/dashboard/dashboard_widget.dart"
+      ]
+    },
+    {
+      "type": "page",
+      "key": "Scaffold_zxm6v3ux",
+      "name": "VitalsTracking",
+      "primary_files": [
+        "lib/vitals_tracking/vitals_tracking_model.dart",
+        "lib/vitals_tracking/vitals_tracking_widget.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "allergies",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/allergies.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "conditions_list",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/conditions_list.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "consents",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/consents.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "diet_plans",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/diet_plans.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "doctor_patient_link",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/doctor_patient_link.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "doctors",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/doctors.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "drug_reference",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/drug_reference.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "exercise_routine",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/exercise_routine.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "family_history",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/family_history.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "job_nature",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/job_nature.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "medical_conditions",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/medical_conditions.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "medication_logs",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/medication_logs.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "medication_schedule",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/medication_schedule.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "medications",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/medications.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "menstrual_cycles",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/menstrual_cycles.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "patients",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/patients.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "reports",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/reports.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "sleep_history",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/sleep_history.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "social_history",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/social_history.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "surgical_history",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/surgical_history.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "vitals_bp",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/vitals_bp.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    },
+    {
+      "type": "supabase_table",
+      "key": "",
+      "name": "vitals_sugar",
+      "primary_files": [
+        "lib/backend/supabase/database/tables/vitals_sugar.dart"
+      ],
+      "related_files": [
+        "lib/backend/supabase/database/database.dart",
+        "lib/backend/supabase/database/row.dart",
+        "lib/backend/supabase/database/table.dart",
+        "lib/backend/supabase/supabase.dart"
+      ]
+    }
+  ]
+}

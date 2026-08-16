@@ -1,0 +1,34 @@
+import 'dart:convert';
+import 'dart:math' as math;
+
+import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
+import 'package:intl/intl.dart';
+import 'package:timeago/timeago.dart' as timeago;
+import '/flutter_flow/custom_functions.dart';
+import '/flutter_flow/lat_lng.dart';
+import '/flutter_flow/place.dart';
+import '/flutter_flow/uploaded_file.dart';
+import '/backend/schema/structs/index.dart';
+import '/backend/supabase/supabase.dart';
+import '/auth/supabase_auth/auth_util.dart';
+
+/// Classifies a blood sugar reading into an alert tier (normal/elevated/high)
+/// from its value (mg/dL) and reading context.
+String? calculateSugarAlertTier(
+  String? valueText,
+  String? readingContext,
+) {
+  final value = double.tryParse((valueText ?? '').trim());
+  if (value == null) return 'unknown';
+  final isFasting = (readingContext ?? '').toLowerCase() == 'fasting';
+  if (isFasting) {
+    if (value >= 126) return 'high';
+    if (value >= 100) return 'elevated';
+    return 'normal';
+  } else {
+    if (value >= 200) return 'high';
+    if (value >= 140) return 'elevated';
+    return 'normal';
+  }
+}

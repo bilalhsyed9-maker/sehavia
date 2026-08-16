@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "flutterflow_ai": {
+      "type": "stdio",
+      "command": "dart",
+      "args": [
+        "run",
+        "C:\\Users\\Dell\\projects\\sehavia_app\\sehavia\\.flutterflow/sdk/flutterflow_ai\\mcp\\server.dart",
+        "--dir",
+        "C:\\Users\\Dell\\projects\\sehavia_app\\sehavia"
+      ],
+      "env": {}
+    },
+    "supabase": {
+      "type": "http",
+      "url": "https://mcp.supabase.com/mcp?project_ref=oexaxabotzlthzydagou&features=docs%2Caccount%2Cdatabase%2Cdebugging%2Cdevelopment%2Cfunctions%2Cbranching"
+    }
+  }
+}
